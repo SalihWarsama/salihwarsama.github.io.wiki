@@ -1,6 +1,6 @@
 ## About My [Site](https://salihwarsama.github.io/about/)
-- [Why I Created It]()
 - [How I Created It]()
+- [Why I Created It]()
 - [Who Is This For?]()
 
 ## About Me
