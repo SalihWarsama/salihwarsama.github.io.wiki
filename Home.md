@@ -1,6 +1,6 @@
 Welcome to the salihwarsama.github.io wiki!
 
-- [About My Site] (https://salihwarsama.github.io/about/)
+- [About My Site](https://salihwarsama.github.io/about/)
   - [Why I Created It]()
   - [How I Created It]()
   - [Who Is This For?]()
